@@ -1,0 +1,9 @@
+{
+    "name": "csi-project/backend",
+    "description": "Backend สำหรับโปรเจ็ค WiFi CSI Human Detection (Web -> MQTT -> ESP32 -> MQTT -> MySQL)",
+    "version": "1.0.0",
+    "require": {
+        "php": ">=7.4",
+        "php-mqtt/client": "^2.0"
+    }
+}

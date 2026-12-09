@@ -1,0 +1,10 @@
+# ไฟล์ตั้งค่าจริง (มีรหัสผ่าน)
+config.php
+
+# ไลบรารีที่ติดตั้งด้วย composer install
+vendor/
+
+# อื่นๆ
+*.log
+.vscode/
+.idea/
